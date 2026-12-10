@@ -11,8 +11,8 @@ class Mysetup < Formula
   desc "Keep your AI agent skills in sync across your computers (preview)"
   homepage "https://mysetup.ai"
   # The macOS universal binary is the default; Linux selects its static build per CPU.
-  url "https://mysetup.ai/cli/releases/0.2.47/mysetup-0.2.47-macos-universal.tar.gz"
-  sha256 "3d5093893732427cce6a9cb29cec25e3bc7a13d2530aac867208bc0c97600427"
+  url "https://mysetup.ai/cli/releases/0.2.49/mysetup-0.2.49-macos-universal.tar.gz"
+  sha256 "fdce1f4a229a03c8f658fbe2221eb60c8dbe43839a50a2a5d3a11ef963e3e894"
   license :cannot_represent
 
   livecheck do
@@ -26,12 +26,12 @@ class Mysetup < Formula
 
   on_linux do
     on_intel do
-      url "https://mysetup.ai/cli/releases/0.2.47/mysetup-0.2.47-linux-x86_64.tar.gz"
-      sha256 "af286eeace08d7481b1f26234f3cb8e5215d12224df24007bb9b3867baec671a"
+      url "https://mysetup.ai/cli/releases/0.2.49/mysetup-0.2.49-linux-x86_64.tar.gz"
+      sha256 "5136f9229a8953af86c4ad916581fd925915524fff4a346a43df4ad97654a643"
     end
     on_arm do
-      url "https://mysetup.ai/cli/releases/0.2.47/mysetup-0.2.47-linux-arm64.tar.gz"
-      sha256 "534cd0bb9be424b776ddccca574e5e58d3f918564d58a7e2736404377a4c0265"
+      url "https://mysetup.ai/cli/releases/0.2.49/mysetup-0.2.49-linux-arm64.tar.gz"
+      sha256 "eb801d01c905563bdad4755bca6e7617f0ba2e780f72a3074fcd629a32eae1c3"
     end
   end
 
